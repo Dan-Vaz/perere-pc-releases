@@ -24,6 +24,7 @@ Pense nele como um aparelho de DVD: o aparelho é este; os filmes você traz.
 
 <p align="center"><img src="telas/inicio.jpg" width="49%" alt="Tela inicial"> <img src="telas/tv.jpg" width="49%" alt="Lista de canais com prévia"></p>
 <p align="center"><img src="telas/guia.jpg" width="49%" alt="Guia de programação"> <img src="telas/canal.jpg" width="49%" alt="Canal ao vivo"></p>
+<p align="center"><img src="telas/ja-passou.jpg" width="49%" alt="O que já passou no canal nas últimas 24 horas"> <img src="telas/reloginho.jpg" width="49%" alt="Aviso do reloginho antes de trocar de canal"></p>
 <p align="center"><img src="telas/filme.jpg" width="49%" alt="Ficha do filme"> <img src="telas/serie.jpg" width="49%" alt="Episódios da série"></p>
 <p align="center"><img src="telas/perfis.jpg" width="49%" alt="Perfis"> <img src="telas/temas.jpg" width="49%" alt="Temas de cores"></p>
 
@@ -31,7 +32,10 @@ Pense nele como um aparelho de DVD: o aparelho é este; os filmes você traz.
 
 ## O que ele faz
 
-- **TV ao vivo** com prévia do canal, troca pelo número, favoritos e **guia de programação**.
+- **TV ao vivo** com prévia do canal, troca pelo número e favoritos.
+- **Guia de programação** com 24 horas para trás e 24 para a frente. Nos canais brasileiros mais conhecidos, os horários vêm de guias públicos, atualizados ao longo do dia.
+- **Já passou:** veja o que o canal exibiu nas últimas 24 horas e abra o filme ou a série no catálogo da sua lista, ou a gravação do provedor, se ele oferecer.
+- **Reloginho:** marque um programa que ainda vai passar e, na hora, o Pererê avisa e troca de canal sozinho.
 - **Filmes e séries** com capa, sinopse e nota. Continua de onde você parou e passa sozinho para o próximo episódio.
 - **Continue assistindo**, **Minha lista** e busca em tudo de uma vez.
 - **Perfis** para a família, com **perfil infantil** que mostra só conteúdo de criança.
@@ -57,7 +61,13 @@ O Pererê precisa dos dados de uma lista (servidor, usuário e senha) para mostr
 Não. O Pererê é só o player.
 
 **Meus dados vão para algum lugar?**
-Não. O login fica guardado só no seu computador, cifrado pelo Windows, e o programa conversa direto com o servidor da sua lista.
+Não. O login fica guardado só no seu computador, cifrado pelo Windows, e o programa conversa direto com o servidor da sua lista. Ele também baixa guias de programação públicos e procura versões novas, sem enviar nada seu.
+
+**Dá para rever qualquer programa que já passou?**
+Nem todos. Filmes e séries abrem quando estão no catálogo da sua lista. Jornal, futebol e programas ao vivo só abrem se o seu provedor gravar o canal. O Pererê não grava nada no seu computador.
+
+**O reloginho funciona com o programa fechado?**
+Não. O Pererê precisa estar aberto; pode ficar minimizado.
 
 ## Licenças
 
