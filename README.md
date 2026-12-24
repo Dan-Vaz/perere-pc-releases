@@ -26,6 +26,7 @@ Pense nele como um aparelho de DVD: o aparelho é este; os filmes você traz.
 <p align="center"><img src="telas/guia.jpg" width="49%" alt="Guia de programação"> <img src="telas/canal.jpg" width="49%" alt="Canal ao vivo"></p>
 <p align="center"><img src="telas/ja-passou.jpg" width="49%" alt="O que já passou no canal nas últimas 24 horas"> <img src="telas/reloginho.jpg" width="49%" alt="Aviso do reloginho antes de trocar de canal"></p>
 <p align="center"><img src="telas/filme.jpg" width="49%" alt="Ficha do filme"> <img src="telas/serie.jpg" width="49%" alt="Episódios da série"></p>
+<p align="center"><img src="telas/teclado.jpg" width="49%" alt="Teclado na tela, usado com o controle de videogame"> <img src="telas/desligar.jpg" width="49%" alt="Menu para fechar, reiniciar ou desligar"></p>
 <p align="center"><img src="telas/perfis.jpg" width="49%" alt="Perfis"> <img src="telas/temas.jpg" width="49%" alt="Temas de cores"></p>
 
 <sub>Telas feitas com uma lista de demonstração: os nomes, as imagens e o vídeo de teste são inventados.</sub>
@@ -41,7 +42,9 @@ Pense nele como um aparelho de DVD: o aparelho é este; os filmes você traz.
 - **Perfis** para a família, com **perfil infantil** que mostra só conteúdo de criança.
 - **Controle parental** com senha para as categorias adultas.
 - **Temas de cores**, áudio e legenda à escolha, janela ou tela cheia (F11).
-- Funciona com **mouse, teclado ou controle remoto** (receptor USB, como o Flirc).
+- **Controle de videogame** em todas as telas: Xbox, PlayStation, Nintendo e outros, por cabo ou Bluetooth, com teclado na tela para escrever.
+- Funciona também com **mouse, teclado ou controle remoto** (receptor USB, como o Flirc).
+- **Menu de desligar:** fecha ou reinicia o Pererê e desliga ou reinicia o computador, sem levantar do sofá.
 - **Atualiza sozinho** quando sai uma versão nova.
 
 ## Como instalar
@@ -68,6 +71,9 @@ Nem todos. Filmes e séries abrem quando estão no catálogo da sua lista. Jorna
 
 **O reloginho funciona com o programa fechado?**
 Não. O Pererê precisa estar aberto; pode ficar minimizado.
+
+**Como uso o controle de videogame?**
+Ligue por cabo ou Bluetooth e aperte um botão. A escolhe, B volta e Start abre o menu de desligar. A lista completa está em **Ajustes › Teclado e controle**. Se o Windows não reconhecer o seu controle, o Pererê pede para apertar cada botão uma vez e guarda.
 
 ## Licenças
 
