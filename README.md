@@ -39,6 +39,7 @@ Pense nele como um aparelho de DVD: o aparelho é este; os filmes você traz.
 - **Reloginho:** marque um programa que ainda vai passar e, na hora, o Pererê avisa e troca de canal sozinho.
 - **Filmes e séries** com capa, sinopse e nota. Continua de onde você parou e passa sozinho para o próximo episódio.
 - **Continue assistindo**, **Minha lista** e busca em tudo de uma vez.
+- **Tela inicial do seu jeito:** segure OK num canal, filme ou série para pôr nos favoritos e na tela inicial.
 - **Perfis** para a família, com **perfil infantil** que mostra só conteúdo de criança.
 - **Controle parental** com senha para as categorias adultas.
 - **Temas de cores**, áudio e legenda à escolha, janela ou tela cheia (F11).
@@ -73,7 +74,7 @@ Nem todos. Filmes e séries abrem quando estão no catálogo da sua lista. Jorna
 Não. O Pererê precisa estar aberto; pode ficar minimizado.
 
 **Como uso o controle de videogame?**
-Ligue por cabo ou Bluetooth e aperte um botão. A escolhe, B volta e Start abre o menu de desligar. A lista completa está em **Ajustes › Teclado e controle**. Se o Windows não reconhecer o seu controle, o Pererê pede para apertar cada botão uma vez e guarda.
+Ligue por cabo ou Bluetooth e aperte um botão. A escolhe, B volta e Start abre o menu de desligar. Segurar o A num canal, filme ou série mostra as opções de favoritos, e o Y põe nos favoritos na hora. A lista completa está em **Ajustes › Teclado e controle**. Se o Windows não reconhecer o seu controle, o Pererê pede para apertar cada botão uma vez e guarda.
 
 ## Licenças
 
