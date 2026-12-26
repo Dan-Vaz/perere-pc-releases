@@ -29,6 +29,8 @@ Pense nele como um aparelho de DVD: o aparelho é este; os filmes você traz.
 <p align="center"><img src="telas/teclado.jpg" width="49%" alt="Teclado na tela, usado com o controle de videogame"> <img src="telas/desligar.jpg" width="49%" alt="Menu para fechar, reiniciar ou desligar"></p>
 <p align="center"><img src="telas/perfis.jpg" width="49%" alt="Perfis"> <img src="telas/temas.jpg" width="49%" alt="Temas de cores"></p>
 
+<p align="center"><img src="telas/fantasias.jpg" width="70%" alt="O sapinho do Pererê fantasiado em treze datas comemorativas"></p>
+
 <sub>Telas feitas com uma lista de demonstração: os nomes, as imagens e o vídeo de teste são inventados.</sub>
 
 ## O que ele faz
@@ -43,6 +45,7 @@ Pense nele como um aparelho de DVD: o aparelho é este; os filmes você traz.
 - **Perfis** para a família, com **perfil infantil** que mostra só conteúdo de criança.
 - **Controle parental** com senha para as categorias adultas.
 - **Temas de cores**, áudio e legenda à escolha, janela ou tela cheia (F11).
+- **Fantasias nas datas comemorativas:** no dia, o sapinho do logo aparece fantasiado e dá os parabéns. Tem Natal, Ano Novo, Carnaval, Páscoa, Dia das Mães, São João, Dia das Crianças, Halloween e outras. Entra e sai sozinho, à meia-noite.
 - **Controle de videogame** em todas as telas: Xbox, PlayStation, Nintendo e outros, por cabo ou Bluetooth, com teclado na tela para escrever.
 - Funciona também com **mouse, teclado ou controle remoto** (receptor USB, como o Flirc).
 - **Menu de desligar:** fecha ou reinicia o Pererê e desliga ou reinicia o computador, sem levantar do sofá.
