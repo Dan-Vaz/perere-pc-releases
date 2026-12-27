@@ -5,7 +5,7 @@
 <p align="center"><b>Um player bonito e fácil para assistir à sua lista de TV, filmes e séries no Windows.</b><br>
 Também existe <a href="https://github.com/Dan-Vaz/iptv-stream-releases">para Android TV, TV Box e celular</a>.</p>
 
-<p align="center"><a href="https://github.com/Dan-Vaz/perere-pc-releases/releases/latest"><b>⬇ Baixar para Windows</b></a></p>
+<p align="center"><a href="https://github.com/Dan-Vaz/perere-pc-releases/releases/latest/download/Perere-PC.exe"><b>⬇ Baixar para Windows</b></a></p>
 
 ---
 
@@ -45,7 +45,7 @@ Pense nele como um aparelho de DVD: o aparelho é este; os filmes você traz.
 - **Perfis** para a família, com **perfil infantil** que mostra só conteúdo de criança.
 - **Controle parental** com senha para as categorias adultas.
 - **Temas de cores**, áudio e legenda à escolha, janela ou tela cheia (F11).
-- **Fantasias nas datas comemorativas:** no dia, o sapinho do logo aparece fantasiado e dá os parabéns. Tem Natal, Ano Novo, Carnaval, Páscoa, Dia das Mães, São João, Dia das Crianças, Halloween e outras. Entra e sai sozinho, à meia-noite.
+- **Fantasias nas datas comemorativas:** o sapinho do logo aparece fantasiado e dá os parabéns no dia. Tem Carnaval, Páscoa, Dia das Mães, São João, Dia das Crianças, Halloween e outras. O Natal vai de 22 a 27 de dezembro, e o Ano Novo segue até 5 de janeiro. Entra e sai sozinho.
 - **Controle de videogame** em todas as telas: Xbox, PlayStation, Nintendo e outros, por cabo ou Bluetooth, com teclado na tela para escrever.
 - Funciona também com **mouse, teclado ou controle remoto** (receptor USB, como o Flirc).
 - **Menu de desligar:** fecha ou reinicia o Pererê e desliga ou reinicia o computador, sem levantar do sofá.
@@ -53,7 +53,7 @@ Pense nele como um aparelho de DVD: o aparelho é este; os filmes você traz.
 
 ## Como instalar
 
-1. Clique em [**Baixar para Windows**](https://github.com/Dan-Vaz/perere-pc-releases/releases/latest) e baixe o arquivo `Perere-PC-...exe`.
+1. Clique em [**Baixar para Windows**](https://github.com/Dan-Vaz/perere-pc-releases/releases/latest/download/Perere-PC.exe) ou digite **is.gd/pererepc** no navegador. Os dois baixam sempre a versão mais nova, no arquivo `Perere-PC.exe`.
 2. Abra o arquivo. O Windows pode mostrar um aviso azul, porque o programa não tem assinatura paga: clique em **Mais informações** e depois em **Executar assim mesmo**.
 3. O ícone aparece na área de trabalho e o programa abre. Na primeira vez, digite os dados que o seu provedor enviou.
 
