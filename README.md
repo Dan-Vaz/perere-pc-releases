@@ -7,6 +7,8 @@ Também existe <a href="https://github.com/Dan-Vaz/iptv-stream-releases">para An
 
 <p align="center"><a href="https://github.com/Dan-Vaz/perere-pc-releases/releases/latest/download/Perere-PC.exe"><b>⬇ Baixar para Windows</b></a></p>
 
+<p align="center">📅 Projeto iniciado em <b>24 de junho de 2026</b>. A versão para PC começou em <b>20 de dezembro de 2026</b>.</p>
+
 ---
 
 ## ⚠️ Antes de baixar: ele é só um player
